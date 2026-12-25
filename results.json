@@ -1,0 +1,42 @@
+{
+  "standard": {
+    "PID": {
+      "success_rate": 99.7,
+      "mean_abs_vy": 1.564,
+      "mean_abs_x": 1.419,
+      "mean_fuel": 129.762
+    },
+    "PPO (behavior-cloned init only)": {
+      "success_rate": 99.7,
+      "mean_abs_vy": 1.66,
+      "mean_abs_x": 1.4,
+      "mean_fuel": 129.557
+    },
+    "PPO (fine-tuned)": {
+      "success_rate": 97.4,
+      "mean_abs_vy": 1.224,
+      "mean_abs_x": 1.758,
+      "mean_fuel": 90.959
+    }
+  },
+  "hard (gusts + 2x sensor noise)": {
+    "PID": {
+      "success_rate": 96.1,
+      "mean_abs_vy": 1.647,
+      "mean_abs_x": 1.851,
+      "mean_fuel": 127.418
+    },
+    "PPO (behavior-cloned init only)": {
+      "success_rate": 96.0,
+      "mean_abs_vy": 1.699,
+      "mean_abs_x": 1.836,
+      "mean_fuel": 127.505
+    },
+    "PPO (fine-tuned)": {
+      "success_rate": 90.2,
+      "mean_abs_vy": 1.188,
+      "mean_abs_x": 2.334,
+      "mean_fuel": 98.11
+    }
+  }
+}
