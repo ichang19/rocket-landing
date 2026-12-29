@@ -6,6 +6,8 @@ A simulated rocket that has to land upright on a pad using only noisy sensors. I
 
 *Same start, gusts and sensor noise for both. This is one example where both land; the success rates are below.*
 
+**Full report:** [2D Rocket Landing with a Kalman Filter, PID and PPO](https://docs.google.com/document/d/1_pgxXbb-XuCqbmePYXVGKF6Z-S7hcltV59B_BxiiFlo/edit)
+
 ## How it works
 
 ```mermaid
